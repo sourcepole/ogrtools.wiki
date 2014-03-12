@@ -6,38 +6,28 @@ The ogrtransform library uses a configuration in JSON format to transform data.
 This JSON-format can have several sections.
 
 ###Metadata
-dst-dsco
-:           Here, the data-set creation option is given.
-
-dst_lco
-:           Sets the layer-creation option. For instance the name of 
-the Schema to be generated, if any, can be given.
+    dst-dsco     Here, the data-set creation option is given.
+    dst_lco      Sets the layer-creation option. For instance the name of 
+                 the Schema to be generated, if any, can be given.
 
 ###Layers
-layers
-:In the layer-section OGR is told how to handle individual layers, as there can be a field 
-for every layer. The field name will be the name of the layer after the transformation.
-This can be manipulated to one's choosing.
+    layers       In the layer-section OGR is told how to handle individual layers, as there can be a field 
+                 for every layer. The field name will be the name of the layer after the transformation.
+                 This can be manipulated to one's choosing.
 
 Within the following bracket-pair, all fields of the layer itself are listed.
 Each field of the layer again comes with the new name that will be set as its identifier, 
 followed by information about itself. This includes:
 
-src
-:           The original name before the transformation
-
-type
-:           The type of the field, e.g. "String" or "Real". These types again can be 
-changed, for instance casting integers given as Strings to Integers, but off course here
-also lies a possibility of mismatches.
+    src           The original name before the transformation
+    type          The type of the field, e.g. "String" or "Real". These types again can be 
+                  changed, for instance casting integers given as Strings to Integers, but off course here
+                  also lies a possibility of mismatches.
 
 Next, the geom-type of the layer and its original name are listed, identified by 
 
-geometry_type
-
-
-src_layer
-
+    geometry_type
+    src_layer
 
 Afterwards, the geometry-type-fields are listed in a similar way as the normal fields. 
 One can again set the name after the transformation, and information like "src"-name 
@@ -47,23 +37,16 @@ transformation.
 
 ###Source-format
 
-src_format
-:               Specifies the input-format
+    src_format    Specifies the input-format
 
 ###Enumerations
-enums
-:               Starts the enum-section. Each enumeration gets a sub-section
-
-src_name
-:               Specifies the name in the source-file 
-
-values
-:               For each enum, all its values are listed here. Holds information such as the text, the actual
-enum and its id. Each enumeration-name can be changed, along with all its values.
+    enums         Starts the enum-section. Each enumeration gets a sub-section
+    src_name      Specifies the name in the source-file
+    values        For each enum, all its values are listed here. Holds information such as the text, the   
+                  actual enum and its id. Each enumeration-name can be changed, along with all its values.
 
 ###Output-format
-dst_format
-:               Sets the format of the output-file
+    dst_format    Sets the format of the output-file
 
 ###Example
 
