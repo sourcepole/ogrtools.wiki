@@ -6,7 +6,7 @@ The ogrtransform library uses a configuration in JSON format to transform data.
 This JSON-format can have several sections.
 
 ###Metadata
-    dst-dsco     Here, the data-set creation option is given.
+    dst_dsco     Here, the data-set creation option is given.
     dst_lco      Sets the layer-creation option. For instance the name of 
                  the Schema to be generated, if any, can be given.
 
