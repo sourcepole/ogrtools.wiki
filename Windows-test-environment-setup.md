@@ -9,4 +9,5 @@
   - http://gisinternals.com/sdk/Download.aspx?file=release-1600-gdal-mapserver\GDAL-1.10.0.win32-py2.7.msi
     - Installieren mit Python Home C:\QGIS\apps\Python27
 * Interlis Plugin installieren
+  -Folgendes Repository in QGIS registrieren und Interlis-Plugin von dort installieren
   - http://build.sourcepole.ch/qgis/beta.xml
