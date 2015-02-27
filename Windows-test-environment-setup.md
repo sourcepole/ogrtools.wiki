@@ -1,7 +1,7 @@
 * QGIS Portable (2.6.1)
   - http://wiki.gfoss.it/index.php/Qgis_Portable
   - Entpacken in C:\QGIS
-* GDAL/OGR Nightly build von http://gisinternals.com/sdk/
+* GDAL/OGR Nightly build von http://www.gisinternals.com/sdk.php
   - http://gisinternals.com/sdk/Download.aspx?file=release-1600-gdal-mapserver.zip
     - bin\*.dll nach C:\QGIS\bin kopieren
     - bin\gdal\apps\* nach C:\QGIS\bin kopieren
