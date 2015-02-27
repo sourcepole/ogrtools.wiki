@@ -1,4 +1,4 @@
-* QGIS Portable (2.0.1?)
+* QGIS Portable (2.6.1)
   - http://wiki.gfoss.it/index.php/Qgis_Portable
   - Entpacken in C:\QGIS
 * GDAL/OGR Nightly build von http://gisinternals.com/sdk/
