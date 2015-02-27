@@ -1,5 +1,5 @@
 * QGIS Portable (2.0.1?)
-  - http://webgis.arpa.piemonte.it/pub/qgis_portable.zip
+  - http://wiki.gfoss.it/index.php/Qgis_Portable
   - Entpacken in C:\QGIS
 * GDAL/OGR Nightly build von http://gisinternals.com/sdk/
   - http://gisinternals.com/sdk/Download.aspx?file=release-1600-gdal-mapserver.zip
