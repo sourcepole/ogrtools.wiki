@@ -2,7 +2,7 @@
   - http://wiki.gfoss.it/index.php/Qgis_Portable
   - Entpacken in C:\QGIS
 * GDAL/OGR Nightly build von http://www.gisinternals.com/sdk.php
-  - http://gisinternals.com/sdk/Download.aspx?file=release-1600-gdal-mapserver.zip
+  - http://download.gisinternals.com/sdk/downloads/release-1600-dev.zip
     - bin\*.dll nach C:\QGIS\bin kopieren
     - bin\gdal\apps\* nach C:\QGIS\bin kopieren
     - C:\QGIS\bin\gdalplugins umbennennen nach C:\QGIS\bin\gdalplugins.xxx oder durch bin\gdal\plugins\* ersetzen.
